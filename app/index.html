@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koi Deals — Black Friday Finder</title>
+<meta name="description" content="28 real Black Friday and Cyber Monday deals, checked price by price, with an honest verdict on each one.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY &middot; 27 NOV &ndash; CYBER MONDAY 30 NOV 2026</p>
+    <h1>Koi Deals</h1>
+    <p class="tagline">Real Black Friday deals, checked price by price &mdash; and an honest verdict on whether each one is really a deal.</p>
+    <dl class="stats">
+      <div><dt>Deals checked</dt><dd id="stat-count">28</dd></div>
+      <div><dt>Stores</dt><dd>5</dd></div>
+      <div><dt>Strong deals</dt><dd>19</dd></div>
+      <div><dt>Biggest saving</dt><dd>$1,300</dd></div>
+      <div><dt>Prices checked</dt><dd>9&ndash;27 Nov 2026</dd></div>
+    </dl>
+    <p class="honesty">Every price was read from the store&rsquo;s own product page or from a dated deal report that states it checked the store. Best Buy &ldquo;regular&rdquo; prices are Best Buy&rsquo;s own <em>Comp. value</em> &mdash; a reference price, not proof the item sold at that price. Each card shows its own check date and whether its link goes straight to the store, to a deal listing, or to a store category page.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="search">Search
+      <input id="q" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;Ninja&rdquo;, &ldquo;LEGO&rdquo;&hellip;" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="cat">
+        <option value="">All categories</option>
+        <option>Tech</option>
+        <option>Kitchen &amp; home</option>
+        <option>Toys</option>
+      </select>
+    </label>
+    <label>Store
+      <select id="store">
+        <option value="">All stores</option>
+        <option>Amazon</option>
+        <option>Best Buy</option>
+        <option>SharkNinja</option>
+        <option>Target</option>
+        <option>Walmart</option>
+      </select>
+    </label>
+    <label>Min. discount
+      <select id="mindisc">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="pct">Biggest % off</option>
+        <option value="save">Biggest $ saved</option>
+        <option value="low">Lowest sale price</option>
+        <option value="high">Highest sale price</option>
+      </select>
+    </label>
+    <label class="check"><input id="realonly" type="checkbox"> Real deals only &mdash; hide FAIR &amp; WEAK</label>
+    <button id="reset" type="button">Reset</button>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section id="list" class="grid" aria-label="Deals"></section>
+  <section id="detail" class="detail" hidden></section>
+  <p class="empty" id="empty" hidden>No deals match. Try clearing the search or lowering the minimum discount.</p>
+
+  <section class="how">
+    <h2>How to read a card</h2>
+    <ul>
+      <li><span class="badge strong">STRONG</span> A genuine cut &mdash; often a record low or near it.</li>
+      <li><span class="badge good">GOOD</span> A real saving, just not the deepest cut.</li>
+      <li><span class="badge fair">FAIR</span> The cut looks big, but the price hasn&rsquo;t actually moved lately.</li>
+      <li><span class="badge weak">WEAK</span> Barely a discount &mdash; only worth it if you already wanted the item.</li>
+    </ul>
+    <p><strong>At the store</strong> means the button opens the store&rsquo;s own product page. <strong>Via deal listing</strong> means it opens the dated report that links out to the store. <strong>Store category page</strong> means the deal was read on the store&rsquo;s deals page for that range. Prices were checked on the date on each card &mdash; they can change, and a deal can sell out.</p>
+    <p>Deals we checked and deliberately left out: a Nintendo Switch 2 bundle at $499.99 (that is its standard price, not a cut), a TV with no &ldquo;was&rdquo; price to judge it by, and a Dyson sale that had already ended on 21 Nov.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Koi Deals is an independent roundup. It is not affiliated with Best Buy, Amazon, Walmart, Target, SharkNinja, or any brand named here. Store names are used only to say where a deal was found. This page loads nothing from the network &mdash; every deal lives in its own files.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
